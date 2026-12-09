@@ -2,3 +2,6 @@
 *.o
 build/
 .vscode/tempCodeRunnerFile.*
+.vscode/
+desktop.ini
+*.exe
